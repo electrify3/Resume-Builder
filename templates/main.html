@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Select Template</title>
+    <link rel="stylesheet" href="../static/main.css">
+</head>
+
+<body>
+    <nav>
+
+        <div class="nav">
+            <div class="logo">
+                Resume Build
+            </div>
+            <div class="navMain">
+                <div class="home">
+                    Home
+                </div>
+                <div class="about">
+                    About us
+                </div>
+            </div>
+        </div>
+
+        <div class="navEnd">
+        </div>
+    </nav>
+
+    <header>
+        <h1 class="template-heading">Choose A Resume Template</h1>
+    </header>
+
+    <main>
+        <div class="template-container">
+
+            <div class="template-card">
+                <div class="template-preview">Template Preview</div>
+                <!-- HTML me rakhna hai ki png me, baad me decide kr lege. abbhi text rehne dete hai -->
+                <form method="POST">
+                    <input type="hidden" name="template" value="template1">
+                    <button class="select-btn">Select Template</button>
+                </form>
+            </div>
+
+            <div class="template-card">
+                <div class="template-preview">Template Preview</div>
+                <form method="POST">
+                    <input type="hidden" name="template" value="template2">
+                    <button class="select-btn">Select Template</button>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+
+</html>
